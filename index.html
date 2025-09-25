@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafael Rostov - Recursos Humanos y Tecnología</title>
+    <meta name="description" content="Rafael Rostov: Soluciones integrales en Recursos Humanos y Tecnología para un futuro eficiente">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Rafael Rostov</h2>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li class="nav-item"><a href="#ubicacion" class="nav-link">Ubicación</a></li>
+                    <li class="nav-item"><a href="#mercado" class="nav-link">Mercado</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <!-- Animated Ball -->
+        <div class="hero-ball-container">
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-video-container animate-fade-in">
+                    <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" id="heroVideo">
+                        <source src="https://player.vimeo.com/external/371433846.sd.mp4?s=236dabf0c69c5c0cb0c3c7a9a5a8b2c0" type="video/mp4">
+                        <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4" type="video/mp4">
+                        <!-- Fallback para navegadores que no soportan video -->
+                        <div class="video-fallback">
+                            <div class="fallback-content">
+                                <i class="fas fa-rocket"></i>
+                                <h3>Innovación Disruptiva</h3>
+                                <p>Transformamos Empresas con Tecnología</p>
+                                <div class="fallback-features">
+                                    <span><i class="fas fa-brain"></i> IA</span>
+                                    <span><i class="fas fa-chart-line"></i> Analytics</span>
+                                    <span><i class="fas fa-lightbulb"></i> Innovation</span>
+                                </div>
+                            </div>
+                        </div>
+                    </video>
+                    <div class="video-overlay">
+                        <div class="video-content">
+                            <h1 class="hero-title">Rafael Rostov</h1>
+                            <p class="hero-subtitle">Tech Innovation Hub</p>
+                            <button class="cta-button" onclick="scrollToSection('servicios')">
+                                Descubrir Soluciones
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-animation"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestras Soluciones</h2>
+                <p class="section-subtitle">Innovación tecnológica que transforma tu negocio</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-category">
+                    <div class="service-category-header">
+                        <i class="fas fa-users service-icon"></i>
+                        <h3>Recursos Humanos</h3>
+                    </div>
+
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-card-header">
+                            <i class="fas fa-calculator service-card-icon"></i>
+                            <h4>Planilla o Payroll</h4>
+                        </div>
+                        <p class="service-description">
+                            Automatización inteligente de procesos de nómina con tecnología de vanguardia.
+                        </p>
+                    </div>
+
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-card-header">
+                            <i class="fas fa-search service-card-icon"></i>
+                            <h4>Headhunting Ejecutivo</h4>
+                        </div>
+                        <p class="service-card-description">
+                            Identificación y atracción de talento de élite para posiciones de liderazgo estratégico.
+                        </p>
+                    </div>
+
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-card-header">
+                            <i class="fas fa-handshake service-card-icon"></i>
+                            <h4>Reclutamiento Masivo</h4>
+                        </div>
+                        <p class="service-description">
+                            Estrategias de reclutamiento escalables para crecimiento exponencial de equipos.
+                        </p>
+                    </div>
+
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-card-header">
+                            <i class="fas fa-building service-card-icon"></i>
+                            <h4>Outsourcing de RRHH</h4>
+                        </div>
+                        <p class="service-description">
+                            Soluciones de externalización que optimizan costos y maximizan eficiencia operativa.
+                        </p>
+                    </div>
+
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-card-header">
+                            <i class="fas fa-graduation-cap service-card-icon"></i>
+                            <h4>Coaching Organizacional</h4>
+                        </div>
+                        <p class="service-description">
+                            Programas de desarrollo que potencian el capital humano y cultura organizacional.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tecnología -->
+                <div class="service-category">
+                    <div class="service-category-header">
+                        <i class="fas fa-robot service-icon"></i>
+                        <h3>Servicios Tecnológicos</h3>
+                    </div>
+                    
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-card-header">
+                            <i class="fas fa-cogs service-card-icon"></i>
+                            <h4>Automatización con Agentes</h4>
+                        </div>
+                        <p class="service-description">
+                            Agentes RPA de próxima generación que revolucionan la productividad empresarial.
+                        </p>
+                    </div>
+
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-card-header">
+                            <i class="fas fa-server service-card-icon"></i>
+                            <h4>Gestión de Infraestructura</h4>
+                        </div>
+                        <p class="service-description">
+                            Monitoreo predictivo y optimización autónoma de infraestructura tecnológica.
+                        </p>
+                    </div>
+
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-card-header">
+                            <i class="fas fa-cloud service-card-icon"></i>
+                            <h4>Servicios en la Nube</h4>
+                        </div>
+                        <p class="service-description">
+                            Arquitecturas cloud escalables que impulsan el crecimiento empresarial exponencial.
+                        </p>
+                    </div>
+
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-card-header">
+                            <i class="fas fa-brain service-card-icon"></i>
+                            <h4>Inteligencia Artificial</h4>
+                        </div>
+                        <p class="service-description">
+                            Soluciones de IA que transforman datos en insights accionables y decisiones inteligentes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="ubicacion" class="location">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestra Base de Operaciones</h2>
+                <p class="section-subtitle">Manhattan, New York - Centro neurálgico de innovación</p>
+            </div>
+            
+            <div class="location-content">
+                <div class="location-info animate-on-scroll">
+                    <div class="location-text">
+                        <h3>Centro de Operaciones</h3>
+                        <p>Estamos estratégicamente ubicados en el corazón financiero de Manhattan, brindando servicios especializados a empresas de la región metropolitana de Nueva York.</p>
+                        <div class="location-details">
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Manhattan, NY 10001</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Lun - Vie: 9:00 AM - 6:00 PM EST</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-globe"></i>
+                                <span>Zona Horaria: EST (UTC-5)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container animate-on-scroll">
+                    <iframe
+                        id="map"
+                        class="map-display"
+                        src="https://maps.google.com/maps?q=Manhattan%2C%20New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Conectemos</h2>
+                <p class="section-subtitle">Estamos listos para impulsar tu transformación digital</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form-container animate-on-scroll">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="nombre" name="nombre" required placeholder="Nombre completo">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder="Correo electrónico empresarial">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="telefono" name="telefono" required placeholder="Teléfono de contacto">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="mensaje" name="mensaje" required placeholder="Cuéntanos sobre tu visión de transformación digital..."></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Iniciar Transformación</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info animate-on-scroll">
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope contact-info-icon"></i>
+                        <div>
+                            <h4>Correo Electrónico</h4>
+                            <p>info@rafaelrostov.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone contact-info-icon"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+51 950 901 357</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-whatsapp contact-info-icon"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>51950901357</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Rafael Rostov</h3>
+                    <p>Tech Innovation Hub</p>
+                    <p>Manhattan, New York - Silicon Valley East</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Soluciones</h4>
+                    <ul>
+                        <li><a href="#servicios">RR.HH.</a></li>
+                        <li><a href="#servicios">Tecnología</a></li>
+                        <li><a href="#ubicacion">Ubicación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Innovación</h4>
+                    <ul>
+                        <li><a href="mailto:info@rafaelrostov.com">info@rafaelrostov.com</a></li>
+                        <li><a href="tel:+51950901357">+51 950 901 357</a></li>
+                        <li><a href="#ubicacion">Operaciones</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Conectemos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rafael Rostov. Todos los derechos reservados. | Innovando desde el corazón de Manhattan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/51950901357?text=Hola%20Rafael%2C%20estoy%20interesado%20en%20explorar%20soluciones%20innovadoras%20de%20RRHH%20y%20tecnolog%C3%ADa%20para%20mi%20empresa.%20%C2%BFCu%C3%A1les%20son%20las%20%C3%BAltimas%20tendencias%20en%20automatizaci%C3%B3n%20e%20IA%20que%20pueden%20transformar%20nuestros%20procesos%3F" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">¡Hablemos!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
